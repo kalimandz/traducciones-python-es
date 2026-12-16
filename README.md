@@ -1,6 +1,3 @@
-# traducciones-python-es
-Portafolio de traducción técnica Inglés a Español Latino | Python, Pygame y documentación técnica
-
 # Héctor Manuel - Traductor Técnico
 Traductor Inglés a Español Latino | Python, Pygame y documentación técnica.
 
@@ -16,4 +13,3 @@ Traductor Inglés a Español Latino | Python, Pygame y documentación técnica.
 
 ## Contacto
 GitHub: @kalimandz
-Gmail: kalipe.mandz@gmail.com
